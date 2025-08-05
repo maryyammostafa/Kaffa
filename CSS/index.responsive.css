@@ -1,0 +1,191 @@
+@media (max-width: 1300px) {
+    header nav .navbar-brand{
+        width: 20%;
+    }
+    header nav .navbar-collapse .navbar-nav{
+        background-color: #000;
+        text-align: center;
+        border-radius: 5px;
+        padding: 10px 0;
+        margin-top: 10px;
+    }
+    header nav .navbar-collapse .navbar-nav .nav-item{
+        margin-inline: auto;
+        width: 90%;
+        margin-bottom: 2px;
+    }
+    header .carousel-inner .carousel-item .carousel-caption h2{
+        font-size: 30px;
+    }
+    header .carousel-inner .carousel-item .carousel-caption p{
+        font-size: 16px;
+        width: 90%;
+    }
+
+    section{
+        padding-block: 25px;
+    }
+
+    #BeansCoffee h2{
+        font-size: 22px;
+        text-shadow: 1.5px 1.5px 1px #362d27;
+    }
+    #BeansCoffee h3{
+        font-size: 30px;
+    }
+    #BeansCoffee i{
+        font-size: 50px;
+    }
+
+    #Book .container{
+        background-image: none;
+    }
+    #Book form{
+        width: 90%;
+        margin-inline: auto;
+        margin-bottom: 20px;
+    }
+    #Book .row .part2 form .row .input{
+        width: 90%;
+    }
+    #Book .row .part2 form .row button{
+        width: 83%;
+    }
+
+    #Menu .tab-content .row .item{
+        width: 90%;
+        margin-inline: auto;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    #Services .row img{
+        display: block;
+        width: 70%;
+        margin: auto;
+    }
+
+    #BeansCoffee h2{
+        font-size: 30px;
+    }
+    #BeansCoffee h3{
+        font-size: 40px;
+    }
+    #BeansCoffee i{
+        font-size: 70px;
+    }
+
+    #Book .row .part2 form .row button{
+        width: 84%;
+    }
+
+    #Menu .tab-content .row .item{
+        width: 70%;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    header nav .navbar-brand{
+        width: 15%;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption h2{
+        font-size: 40px;
+    }
+
+    #BeansCoffee h2{
+        font-size: 37px;
+    }
+    #BeansCoffee h3{
+        font-size: 50px;
+    }
+    #BeansCoffee i{
+        font-size: 90px;
+    }
+
+    #Book .container{
+        background-image: url(../Images/girl.png);
+        background-size: 50%;
+    }
+    #Book .row .part2{
+        width: 52%;
+        margin-left: auto;
+    }
+    #Book .row .part2 form{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #Menu .tab-content .row .item{
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    header nav .navbar-brand{
+        width: 12%;
+    }
+    header .carousel-inner .carousel-item .carousel-caption h2{
+        font-size: 50px;
+    }
+
+    #Services .row img{
+        width: 50%;
+    }
+
+    #BeansCoffee h2{
+        font-size: 50px;
+    }
+    #BeansCoffee h3{
+        font-size: 60px;
+    }
+    #BeansCoffee i{
+        font-size: 95px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    header nav .navbar-brand{
+        width: 8%;
+    }
+    header nav .navbar-collapse .navbar-nav{
+        background-color: transparent;
+    }
+    header nav .navbar-collapse .navbar-nav .nav-item{
+        width: initial;
+        margin-bottom: 0;
+    }
+    header .carousel-inner .carousel-item .carousel-caption h2{
+        font-size: 60px;
+    }
+
+    section{
+        padding-block: 45px;
+    }
+
+    #About .row .part2 .row .box .item{
+        width: initial;
+    }
+
+    #Services .row img{
+        width: 100%;
+    }
+
+    #Book .row .part2 form{
+        width: 95%;
+        margin-bottom: 40px;
+    }
+    #Book .row .part2 form .row .input{
+        width: 80%;
+    }
+    #Book .row .part2 form .row button{
+        width: 75%;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    header .carousel-inner .carousel-item .carousel-caption p{
+        font-size: 18px;
+        width: 85%;
+    }
+}

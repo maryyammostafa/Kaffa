@@ -1,0 +1,27 @@
+body{
+    font-family: "Oswald", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Sansita Swashed", cursive;
+}
+
+section{
+    padding-block: 45px;
+}
+
+#About,
+#Menu{
+    background-image: url(../Images/leaves_pattern.png);
+    background-color: #4d8b55;
+}
+
+.title h2{
+    font-size: 40px;
+    color: #fff;
+}

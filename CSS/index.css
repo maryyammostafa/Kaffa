@@ -1,0 +1,511 @@
+:root{
+    --mainColor: #4d8b55;
+}
+
+/* -------HEADER------- */
+
+header nav .navbar-brand{
+    width: 7%;
+}
+header nav .navbar-toggler{
+    border-color: var(--mainColor);
+}
+header nav .navbar-toggler:focus{
+    box-shadow: none;
+}
+header nav .navbar-toggler[aria-expanded="true"]{
+    background-color: #fff;
+}
+header nav .navbar-toggler span{
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: var(--mainColor);
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 200;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::before,
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::after{
+    content: "";
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::before,
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link .shape,
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::after{
+    display: block;
+    width: 100%;
+    height: calc(100%/3);
+    position: absolute;
+    background-color: var(--mainColor);
+    transition-duration: .5s;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::before{
+    top: 0;
+    left: -100%;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link .shape{
+    top: calc(100%/3);
+    right: -100%;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link::after{
+    bottom: 0;
+    left: -100%;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link:hover .shape{
+    right: 0;
+}
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link:hover::before,
+header nav .navbar-collapse .navbar-nav .nav-item .nav-link:hover::after{
+    left: 0;
+}
+
+header .carousel .carousel-indicators button{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--mainColor);
+}
+header .carousel-inner .carousel-item{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+header .carousel-inner .carousel-item:nth-of-type(1){
+    background-image: url(../Images/banner1.jpg);
+}
+header .carousel-inner .carousel-item:nth-of-type(2){
+    background-image: url(../Images/banner2.jpg);
+}
+header .carousel-inner .carousel-item:nth-of-type(3){
+    background-image: url(../Images/banner3.jpg);
+}
+header .carousel-inner .carousel-item:nth-of-type(4){
+    background-image: url(../Images/banner4.jpg);
+}
+header .carousel-inner .carousel-item::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #000000b3;
+}
+header .carousel-inner .carousel-item .container{
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+header .carousel-inner .carousel-item .carousel-caption{
+    position: initial;
+}
+header .carousel-inner .carousel-item .carousel-caption >*{
+    transform: translateY(-30px);
+    opacity: 0;
+    transition-duration: 1s;
+}
+header .carousel-inner .carousel-item.active .carousel-caption >*{
+    transform: translateY(0px);
+    opacity: 1;
+}
+header .carousel-inner .carousel-item .carousel-caption h2{
+    font-size: 70px;
+    letter-spacing: 1.5px;
+    color: var(--mainColor);
+}
+header .carousel-inner .carousel-item .carousel-caption p{
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    width: 80%;
+    transition-delay: .2s;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns{
+    transition-delay: .4s;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*::before,
+header .carousel-inner .carousel-item .carousel-caption .btns >*::after{
+    content: "";
+    display: block;
+    background-color: var(--mainColor);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    transition-duration: 1s;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*::before{
+    left: -100%;
+    clip-path: polygon(100% 0%, 75% 50%, 100% 100%, 0 100%, 0% 50%, 0 0);
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*::after{
+    right: -100%;
+    clip-path: polygon(100% 0, 100% 50%, 100% 100%, 0% 100%, 25% 50%, 0% 0%);
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*:hover{
+    color: #fff;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*:hover::before{
+    left: 0;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns >*:hover::after{
+    right: 0;
+}
+header .carousel-inner .carousel-item .carousel-caption .btns a{
+    color: var(--mainColor);
+    letter-spacing: 1px;
+    border: 1px solid var(--mainColor);
+    position: relative;
+    overflow: hidden;
+    transition-duration: .5s;
+}
+
+/* -------ABOUT SECTION------- */
+
+#About .row .part1 .item>span{
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+#About .row .part1 .item h2{
+    font-size: 45px;
+    letter-spacing: 1.5px;
+}
+#About .row .part1 .item p{
+    letter-spacing: 1.5px;
+    line-height: 30px;
+}
+#About .row .part1 .item button{
+    border: 1px solid #fff;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+#About .row .part1 .item button::before,
+#About .row .part1 .item button::after{
+    content: "";
+    display: block;
+    background-color: #fff;
+    width: 100%;
+    height: 50%;
+    left: 0;
+    position: absolute;
+    transition-duration: .5s;
+}
+#About .row .part1 .item button::before{
+    top: -50%;
+}
+#About .row .part1 .item button::after{
+    bottom: -50%;
+}
+#About .row .part1 .item button:hover::before{
+    top: 0;
+}
+#About .row .part1 .item button:hover::after{
+    bottom: 0;
+}
+#About .row .part1 .item button span{
+    transition-duration: .5s;
+}
+#About .row .part1 .item button:hover span{
+    color: var(--mainColor);
+}
+#About .row .part2 .row .box .item{
+    width: 230px;
+    height: 390px;
+    margin: auto;
+}
+#About .row .part2 .row .box .item .front{
+    background-position: center;
+    background-size: cover;
+    background-repeat: repeat;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition-duration: 2s; 
+    backface-visibility: hidden;
+}
+#About .row .part2 .row .box:nth-of-type(1) .item .front{
+    background-image: url(../Images/about_front_01.jpg);
+}
+#About .row .part2 .row .box:nth-of-type(2) .item .front{
+    background-image: url(../Images/coffee_1.jpg);
+}
+#About .row .part2 .row .box:nth-of-type(3) .item .front{
+    background-image: url(../Images/coffee_2.jpg);
+}
+#About .row .part2 .row .box .item .back{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition-duration: 2s;
+}
+#About .row .part2 .row .box:nth-of-type(1) .item .back{
+    background-color: #404042;
+}
+#About .row .part2 .row .box:nth-of-type(2) .item .back{
+    background-color: #87744A;
+}
+#About .row .part2 .row .box:nth-of-type(3) .item .back{
+    background-color: #6D1F37;
+}
+#About .row .part2 .row .box .item .back button{
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    border: 1px solid #fff;
+    border-radius: 15px;
+    color: #fff;
+    padding: 5px 20px;
+    transition-duration: .5s;
+}
+#About .row .part2 .row .box .item .back button i{
+    transition-duration: .5s;
+}
+#About .row .part2 .row .box .item .back button:hover{
+    background-color: #fff;
+}
+#About .row .part2 .row .box:nth-of-type(1) .item .back button:hover{
+    color: #404042;
+}
+#About .row .part2 .row .box:nth-of-type(2) .item .back button:hover{
+    color: #87744A;
+}
+#About .row .part2 .row .box:nth-of-type(3) .item .back button:hover{
+    color: #6D1F37;
+}
+#About .row .part2 .row .box .item .back button:hover i{
+    margin-left: 5px;
+}
+#About .row .part2 .row .box .item:hover .front{
+    transform: rotateY(180deg);
+}
+#About .row .part2 .row .box .item:hover .back{
+    transform: rotateY(0);
+}
+
+/* -------BeansCoffee SECTION------- */
+
+#Services{
+    background-image: url(../Images/beans_bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+#Services::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #0009;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#Services .container .row h3{
+    color: #fff;
+}
+#Services .container .row p{
+    color: #c2c2c2;
+    font-weight: 300;
+}
+#Services .container .row i{
+    font-size: 40px;
+    color: var(--mainColor);
+}
+#Services .container .row img{
+    animation: coffeeUp 1s infinite alternate;
+}
+
+/* -------MENU SECTION------- */
+
+#Menu .menuNav{
+    overflow: auto;
+}
+#Menu .menuNav ul{
+    border: 1px solid #fff;
+    width: max-content;
+    margin: auto;
+    border-radius: 10px;
+}
+#Menu .menuNav ul .nav-item button{
+    border-radius: 5px;
+    color: #fff;
+    letter-spacing: 1.5px;
+    transition-duration: .5s;
+}
+#Menu .menuNav ul .nav-item button.active,
+#Menu .menuNav ul .nav-item button:hover{
+    background-color: #fff;
+    color: var(--mainColor);
+}
+#Menu .tab-content .tab-pane.show .item{
+    transform: scale(1);
+    transition-duration: 1s;
+}
+#Menu .tab-content .row .item{
+    position: relative;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    overflow: hidden;
+    transform: scale(0);
+}
+#Menu .tab-content .row .item img{
+    transform: scale(.8);
+    transition-duration: 1s;
+}
+#Menu .tab-content .row .item h6,
+#Menu .tab-content .row .item p{
+    position: absolute;
+    left: 0;
+    padding: 5px;
+    background-image: url(../Images/leaves_pattern.png);
+    background-color: var(--mainColor);
+    color: #fff;
+    text-align: center;
+    border-radius: 0 10px 10px 0;
+    transform: translate(-100%);
+    transition-duration: 1s;
+}
+#Menu .tab-content .row .item h6{
+    top: 10px;
+}
+#Menu .tab-content .row .item p{
+    bottom: 10px;
+}
+#Menu .tab-content .row .item:hover img{
+    transform: scale(1);
+}
+#Menu .tab-content .row .item:hover h6,
+#Menu .tab-content .row .item:hover p{
+    transform: translate(0);
+}
+
+
+/* -------BeansCoffee SECTION------- */
+
+#BeansCoffee{
+    background-image: url(../Images/ice_drinks_bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+#BeansCoffee::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #362d2799;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#BeansCoffee h2{
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--mainColor);
+    text-shadow: 3px 3px 1px #362d27;
+}
+#BeansCoffee h3{
+    font-size: 60px;
+    font-weight: 700;
+    color: #fff;
+}
+#BeansCoffee i{
+    font-size: 95px;
+    cursor: pointer;
+    color: #fff;
+    transition-duration: .5s;
+}
+#BeansCoffee i:hover{
+    color: var(--mainColor);
+}
+
+/* -------Book SECTION------- */
+
+#Book{
+    background-image: url(../Images/black-bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#Book .container{
+    background-image: url(../Images/girl.png);
+    background-position: left bottom;
+    background-size: 60%;
+    background-repeat: no-repeat;
+}
+#Book .row .part2 form{
+    background-image: url(../Images/leaves_pattern.png);
+    background-color: var(--mainColor);
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+#Book .row .part2 form .row .input{
+    width: 70%;
+    margin: auto;
+}
+#Book .row .part2 form .row .input input::placeholder,
+#Book .row .part2 form .row .input textarea::placeholder{
+    font-weight: 300;
+}
+#Book .row .part2 form .row .input input:focus,
+#Book .row .part2 form .row .input textarea:focus{
+    box-shadow: none;
+}
+#Book .row .part2 form .row .input textarea{
+    resize: none;
+}
+#Book .row .part2 form .row button{
+    width: 65%;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    transition-duration: .5s;
+}
+#Book .row .part2 form .row button::after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: var(--mainColor);
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    transition-duration: .5s;
+}
+#Book .row .part2 form .row button:hover{
+    border: 1px solid #fff;
+}
+#Book .row .part2 form .row button:hover::after{
+    bottom: 0;
+}
+
+footer{
+    background-color: #333;
+    color: #fff;
+    border-top: 2px solid #2f2b63;
+}
+footer span{
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+

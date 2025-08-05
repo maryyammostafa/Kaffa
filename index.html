@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaffa</title>
+    <link rel="shortcut icon" href="./Images/icon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/fonts.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/keyframes.css">
+    <link rel="stylesheet" href="./CSS/global.css">
+    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="./CSS/index.responsive.css">
+</head>
+<body>
+
+    <header class="position-relative" id="Home">
+        <nav class="navbar navbar-expand-lg position-absolute z-2 w-100 py-4">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="./Images/logo.png" alt="" class="img-fluid">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="mt-1"></span>
+                    <span class="my-2"></span>
+                    <span class="mb-1"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link me-lg-4 active" aria-current="page" href="#Home">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link me-lg-4" href="#About">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">About</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link me-lg-4" href="#Services">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">Services</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link me-lg-4" href="#Menu">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">Menu</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link me-lg-4" href="#BeansCoffee">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">Beans Coffee</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Book">
+                                <span class="shape"></span>
+                                <span class="text position-relative z-2">Book</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="me-1 active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" class="me-1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" class="me-1" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" class="me-1" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item vh-100 active">
+                    <div class="container">
+                        <div class="carousel-caption text-start d-md-block">
+                            <h2>Elite Coffee Brands</h2>
+                            <p class="my-4 my-xl-5 fw-lighter">Coffee Shop is the place where you can get flavorful coffee strains from global elite brands and roasters at very affordable price. Lorem ipsum dolor sit amet elit. Non, explicabo et sit amet.</p>
+                            <div class="btns">
+                                <a href="#Book" class="btn fs-5 text-decoration-none me-2">
+                                    <span class="fw-light position-relative z-2">Book a table</span>
+                                </a>
+                                <a href="#About" class="btn fs-5 text-decoration-none">
+                                    <span class="fw-light position-relative z-2">About us</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <div class="container">
+                        <div class="carousel-caption text-start d-md-block">
+                            <h2>Hot and tasty coffee</h2>
+                            <p class="my-4 my-xl-5 fw-lighter">Coffee Shop is the place where you can get flavorful coffee strains from global elite brands and roasters at very affordable price. Lorem ipsum dolor sit amet elit. Non, explicabo et sit amet.</p>
+                            <div class="btns">
+                                <a href="#Book" class="btn fs-5 text-decoration-none me-2">
+                                    <span class="fw-light position-relative z-2">Book a table</span>
+                                </a>
+                                <a href="#About" class="btn fs-5 text-decoration-none">
+                                    <span class="fw-light position-relative z-2">About us</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <div class="container">
+                        <div class="carousel-caption text-start d-md-block">
+                            <h2>Dedicated coffee fans</h2>
+                            <p class="my-4 my-xl-5 fw-lighter">Coffee Shop is the place where you can get flavorful coffee strains from global elite brands and roasters at very affordable price. Lorem ipsum dolor sit amet elit. Non, explicabo et sit amet.</p>
+                            <div class="btns">
+                                <a href="#Book" class="btn fs-5 text-decoration-none me-2">
+                                    <span class="fw-light position-relative z-2">Book a table</span>
+                                </a>
+                                <a href="#About" class="btn fs-5 text-decoration-none">
+                                    <span class="fw-light position-relative z-2">About us</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <div class="container">
+                        <div class="carousel-caption text-start d-md-block">
+                            <h2>Celebrate coffee brands</h2>
+                            <p class="my-4 my-xl-5 fw-lighter">Coffee Shop is the place where you can get flavorful coffee strains from global elite brands and roasters at very affordable price. Lorem ipsum dolor sit amet elit. Non, explicabo et sit amet.</p>
+                            <div class="btns">
+                                <a href="#Book" class="btn fs-5 text-decoration-none me-2">
+                                    <span class="fw-light position-relative z-2">Book a table</span>
+                                </a>
+                                <a href="#About" class="btn fs-5 text-decoration-none">
+                                    <span class="fw-light position-relative z-2">About us</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="About">
+        <div class="container">
+            <div class="row">
+                <div class="part1 col-lg-4 mb-4 mb-lg-0">
+                    <div class="item text-light">
+                        <span>BEST FOR YOU</span>
+                        <h2 class="mb-3 mt-1">Who We Are</h2>
+                        <p class="mb-3">We make the delicious coffee for the coffee lovers. We are a team of dedicated coffee fans who celebrate exceptional coffee brands and roasters. Lorem ipsum feugiat.</p>
+                        <button class="btn">
+                            <span class="position-relative z-1">Learn More</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="part2 col-lg-8">
+                    <div class="item">
+                        <div class="row">
+                            <div class="box col-sm-6 col-md-4 mb-4 mb-lg-0">
+                                <div class="item position-relative">
+                                    <div class="front"></div>
+                                    <div class="back">
+                                        <div class="head">
+                                            <img src="./Images/about_back_01.jpg" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="body text-center text-light p-2 ">
+                                            <h3 class="fw-light">People</h3>
+                                            <p class="fw-lighter">By creating an inclusive working environment, and investing in our local communities, we're supporting the people at the heart of our business.</p>
+                                            <button class="btn">Explore <i class="fa-solid fa-angles-right"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box col-sm-6 col-md-4 mb-4 mb-lg-0">
+                                <div class="item position-relative">
+                                    <div class="front"></div>
+                                    <div class="back">
+                                        <div class="head">
+                                            <img src="./Images/about_back_02.jpg" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="body text-center text-light p-2 ">
+                                            <h3 class="fw-light">Coffee</h3>
+                                            <p class="fw-lighter">To continue making coffee the world loves, we're investing in a sustainable coffee supply and supporting the communities behind our coffee.</p>
+                                            <button class="btn">Explore <i class="fa-solid fa-angles-right"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box col-sm-12 col-md-4 mb-4 mb-lg-0">
+                                <div class="item position-relative">
+                                    <div class="front"></div>
+                                    <div class="back">
+                                        <div class="head">
+                                            <img src="./Images/about_back_03.jpg" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="body text-center text-light p-2 ">
+                                            <h3 class="fw-light">Planet</h3>
+                                            <p class="fw-lighter">To keep inspiring the world to love great coffee, we must respect the planet and ensure we reduce our environmental footprint, at every step.</p>
+                                            <button class="btn">Explore <i class="fa-solid fa-angles-right"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Services">
+        <div class="container position-relative">
+            <div class="title text-center mb-5">
+                <h2>Services</h2>
+                <img src="./Images/header_img.png" alt="" class="img-fluid">
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="item">
+                        <div class="row">
+                            <div class="col-12 mb-5">
+                                <div class="item">
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-leaf"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item">
+                                                <h3>Pure Grades</h3>
+                                                <p>Maecenas dapibus mattis eros, at fermentum sapien malesuada sit amet. Quisque in sollicitudin eros.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 mb-5">
+                                <div class="item">
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-seedling"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item">
+                                                <h3>Wide Assortment</h3>
+                                                <p>Cras ut nisl ac sapien interdum scelerisque sed in elit rutrum in massa sed congue eget turpis ligula.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="item">
+                                    <div class="row">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-cloud-sun-rain"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item">
+                                                <h3>Proper Roasting</h3>
+                                                <p>Proin non vulputate diam, ut varius orci. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="item my-5 my-lg-0">
+                        <img src="./Images/services.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="item">
+                        <div class="row">
+                            <div class="col-12 mb-5">
+                                <div class="item">
+                                    <div class="row flex-lg-row-reverse">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-certificate"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item text-lg-end ">
+                                                <h3>High Quality</h3>
+                                                <p>Maecenas dapibus mattis eros, at fermentum sapien malesuada sit amet. Quisque in sollicitudin eros.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 mb-5">
+                                <div class="item">
+                                    <div class="row flex-lg-row-reverse">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-fan"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item text-lg-end ">
+                                                <h3>Excellent Grinding</h3>
+                                                <p>Maecenas dapibus mattis eros, at fermentum sapien malesuada sit amet. Quisque in sollicitudin eros.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="item">
+                                    <div class="row flex-lg-row-reverse">
+                                        <div class="col-2">
+                                            <div class="item">
+                                                <i class="fa-solid fa-mug-saucer"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="item text-lg-end ">
+                                                <h3>Awesome Aroma</h3>
+                                                <p>Maecenas dapibus mattis eros, at fermentum sapien malesuada sit amet. Quisque in sollicitudin eros.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Menu">
+        <div class="container">
+            <div class="title text-center mb-5">
+                <h2>Menu</h2>
+                <img src="./Images/header_img.png" alt="" class="img-fluid">
+            </div>
+            <div class="menuNav ">
+                <ul class="nav nav-pills mb-5" id="pills-tab" role="tablist">
+                    <li class="nav-item me-2" role="presentation">
+                        <button class="nav-link active" id="pills-coffee-tab" data-bs-toggle="pill" data-bs-target="#pills-coffee" type="button" role="tab" aria-controls="pills-coffee" aria-selected="true">Coffee</button>
+                    </li>
+                    <li class="nav-item me-2" role="presentation">
+                        <button class="nav-link" id="pills-goldenCaramelRange-tab" data-bs-toggle="pill" data-bs-target="#pills-goldenCaramelRange" type="button" role="tab" aria-controls="pills-goldenCaramelRange" aria-selected="false">Golden Caramel Range</button>
+                    </li>
+                    <li class="nav-item me-2" role="presentation">
+                        <button class="nav-link" id="pills-coffeeOverIce-tab" data-bs-toggle="pill" data-bs-target="#pills-coffeeOverIce" type="button" role="tab" aria-controls="pills-coffeeOverIce" aria-selected="false">Coffee Over Ice</button>
+                    </li>
+                    <li class="nav-item me-2" role="presentation">
+                        <button class="nav-link" id="pills-frostino-tab" data-bs-toggle="pill" data-bs-target="#pills-frostino" type="button" role="tab" aria-controls="pills-frostino" aria-selected="false">Frostino</button>
+                    </li>
+                    <li class="nav-item me-2" role="presentation">
+                        <button class="nav-link" id="pills-fruitCoolers-tab" data-bs-toggle="pill" data-bs-target="#pills-fruitCoolers" type="button" role="tab" aria-controls="pills-fruitCoolers" aria-selected="false">Fruit Coolers</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-hotChocolate-tab" data-bs-toggle="pill" data-bs-target="#pills-hotChocolate" type="button" role="tab" aria-controls="pills-hotChocolate" aria-selected="false">Hot Chocolate</button>
+                    </li>
+                </ul>
+            </div>
+            <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-coffee" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/1.jpg" class="img-fluid" alt="">
+                                <h6>latte</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/2.jpg" class="img-fluid" alt="">
+                                <h6>Cappuccino</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/3.jpg" class="img-fluid" alt="">
+                                <h6>Flat White</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/4.jpg" class="img-fluid" alt="">
+                                <h6>Flat Black</h6>
+                                <p>4.5<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/5.jpg" class="img-fluid" alt="">
+                                <h6>Mocha</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/6.jpg" class="img-fluid" alt="">
+                                <h6>Cortado</h6>
+                                <p>4.6<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/7.jpg" class="img-fluid" alt="">
+                                <h6>Caramel Cortado</h6>
+                                <p>4.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Coffee/8.jpg" class="img-fluid" alt="">
+                                <h6>Mocha Cortado</h6>
+                                <p>7.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-goldenCaramelRange" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/GoldenCaramelRange/1.jpg" class="img-fluid" alt="">
+                                <h6>Golden Caramel latte</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/GoldenCaramelRange/2.jpg" class="img-fluid" alt="">
+                                <h6>Golden Caramel Iced latte</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/GoldenCaramelRange/3.jpg" class="img-fluid" alt="">
+                                <h6>Golden Caramel Cappuccino</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/GoldenCaramelRange/4.jpg" class="img-fluid" alt="">
+                                <h6>Golden Caramel Iced Cappuccino</h6>
+                                <p>4.5<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/GoldenCaramelRange/5.jpg" class="img-fluid" alt="">
+                                <h6>Golden Caramel Frostino with Light Dairy Swirl</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-coffeeOverIce" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/1.jpg" class="img-fluid" alt="">
+                                <h6>Iced latte</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/2.jpg" class="img-fluid" alt="">
+                                <h6>Iced Cappuccino with whipped milk</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/3.jpg" class="img-fluid" alt="">
+                                <h6>Cold Brew Coffee Black</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/4.jpg" class="img-fluid" alt="">
+                                <h6>Cold Brew Coffee with whipped milk</h6>
+                                <p>4.5<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/5.jpg" class="img-fluid" alt="">
+                                <h6>Iced Americano Black</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/CoffeeOverIce/6.jpg" class="img-fluid" alt="">
+                                <h6>Iced Mocha</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-frostino" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/1.jpg" class="img-fluid" alt="">
+                                <h6>Salted Caramel & Cream Frostino</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/2.jpg" class="img-fluid" alt="">
+                                <h6>Ruby Chocolate Frostino & Light Dairy Swirl</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/3.jpg" class="img-fluid" alt="">
+                                <h6>Belgian Chocolate & Cream Frostino</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/4.jpg" class="img-fluid" alt="">
+                                <h6>Mint Choc Chip Frostino & Cream</h6>
+                                <p>4.5<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/5.jpg" class="img-fluid" alt="">
+                                <h6>Strawberry & Cream Frostino</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/Frostino/6.jpg" class="img-fluid" alt="">
+                                <h6>Coffee Chocolate</h6>
+                                <p>6.4<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-fruitCoolers" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/FruitCoolers/1.jpg" class="img-fluid" alt="">
+                                <h6>Fresh Lemonade</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/FruitCoolers/2.jpg" class="img-fluid" alt="">
+                                <h6>Mango & Passion Fruit Cooler</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/FruitCoolers/3.jpg" class="img-fluid" alt="">
+                                <h6>Red Summer Berries Fruit Cooler</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/FruitCoolers/4.jpg" class="img-fluid" alt="">
+                                <h6>Strawberry Lemonade</h6>
+                                <p>4.5<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-hotChocolate" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/HotChocolate/1.jpg" class="img-fluid" alt="">
+                                <h6>Hot Chocolate</h6>
+                                <p>6.2<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/HotChocolate/2.jpg" class="img-fluid" alt="">
+                                <h6>White Hot Chocolate</h6>
+                                <p>8<sup>$</sup></p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 col-xl-3">
+                            <div class="item mx-sm-1">
+                                <img src="./Images/Menu/HotChocolate/3.jpg" class="img-fluid" alt="">
+                                <h6>Ruby Hot Chocolate With Light Dairy Swirl</h6>
+                                <p>7.8<sup>$</sup></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="BeansCoffee">
+        <div class="container text-center position-relative">
+            <h2>How we Prepare our Beans</h2>
+            <h3 class="my-3 my-lg-4">Watch Video</h3>
+            <i class="fa-regular fa-circle-play" data-bs-toggle="modal" data-bs-target="#exampleModal"></i>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <video src="./Videos/video.mp4" class="img-fluid rounded-2" controls></video>
+            </div>
+        </div>
+    </div>
+
+    <section id="Book" class="pb-0">
+        <div class="container">
+            <div class="title text-center mb-5">
+                <h2>Book Now</h2>
+                <img src="./Images/header_img.png" alt="" class="img-fluid">
+            </div>
+            <div class="row position-relative">
+                <div class="part1 col-5 col-lg-7 d-none d-sm-block"></div>
+                <div class="part2 col-12 col-sm-5">
+                    <div class="item">
+                        <form autocomplete="off" class="py-4">
+                            <h3 class="text-center mb-4 text-light">Booking a table</h3>
+                            <div class="row">
+                                <div class="input input-group mb-3">
+                                    <input  type="text" name="name" class="form-control" placeholder="Name *" required >
+                                </div>
+                                <div class="input input-group mb-3">
+                                    <input  type="text" name="phone" class="form-control" placeholder="Phone *" required >
+                                </div>
+                                <div class="input input-group mb-3">
+                                    <input  type="number" name="people" min="1" class="form-control" placeholder="How Many People *" required >
+                                </div>
+                                <div class="input input-group mb-3">
+                                    <input  type="datetime-local" name="Date" class="form-control" required >
+                                </div>
+                                <div class="input input-group mb-3">
+                                    <textarea name="message" cols="30" rows="10" class="form-control" placeholder="Message"></textarea>
+                                </div>
+                                <button class="btn btn-dark">
+                                    <span class="position-relative z-1">Book Now</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-2 text-center">
+        <p class="fw-lighter m-0">© 2021 <span>SemiCode</span>, Ltd. | All Rights Reserved .</p>
+    </footer>
+
+    <script src="./JS/bootstrap.min.js"></script>
+
+</body>
+</html>
