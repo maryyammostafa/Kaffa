@@ -26,6 +26,11 @@
         padding-block: 25px;
     }
 
+    #Menu .tab-content .row .item{
+        width: 90%;
+        margin-inline: auto;
+    }
+
     #BeansCoffee h2{
         font-size: 22px;
         text-shadow: 1.5px 1.5px 1px #362d27;
@@ -35,6 +40,10 @@
     }
     #BeansCoffee i{
         font-size: 50px;
+    }
+    .modal-dialog{
+        max-width: 320px;
+        margin: auto;
     }
 
     #Book .container{
@@ -52,10 +61,7 @@
         width: 83%;
     }
 
-    #Menu .tab-content .row .item{
-        width: 90%;
-        margin-inline: auto;
-    }
+    
 }
 
 @media (min-width: 371px) and (max-width: 1300px) {
@@ -63,6 +69,10 @@
         display: block;
         width: 70%;
         margin: auto;
+    }
+
+    #Menu .tab-content .row .item{
+        width: 70%;
     }
 
     #BeansCoffee h2{
@@ -74,13 +84,12 @@
     #BeansCoffee i{
         font-size: 70px;
     }
+    .modal-dialog{
+        max-width: 350px;
+    }
 
     #Book .row .part2 form .row button{
         width: 84%;
-    }
-
-    #Menu .tab-content .row .item{
-        width: 70%;
     }
 }
 
@@ -88,9 +97,12 @@
     header nav .navbar-brand{
         width: 15%;
     }
-
     header .carousel-inner .carousel-item .carousel-caption h2{
         font-size: 40px;
+    }
+
+    #Menu .tab-content .row .item{
+        width: 100%;
     }
 
     #BeansCoffee h2{
@@ -101,6 +113,9 @@
     }
     #BeansCoffee i{
         font-size: 90px;
+    }
+    .modal-dialog{
+        max-width: 460px;
     }
 
     #Book .container{
@@ -116,9 +131,6 @@
         margin-bottom: 20px;
     }
 
-    #Menu .tab-content .row .item{
-        width: 100%;
-    }
 }
 
 @media (min-width: 769px) and (max-width: 1300px) {
@@ -141,6 +153,9 @@
     }
     #BeansCoffee i{
         font-size: 95px;
+    }
+    .modal-dialog{
+        max-width: 570px;
     }
 }
 
@@ -171,6 +186,10 @@
         width: 100%;
     }
 
+    .modal-dialog{
+        max-width: 620px;
+    }
+
     #Book .row .part2 form{
         width: 95%;
         margin-bottom: 40px;
@@ -187,5 +206,9 @@
     header .carousel-inner .carousel-item .carousel-caption p{
         font-size: 18px;
         width: 85%;
+    }
+
+    .modal-dialog{
+        max-width: 700px;
     }
 }

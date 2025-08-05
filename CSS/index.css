@@ -9,6 +9,8 @@ header nav .navbar-brand{
 }
 header nav .navbar-toggler{
     border-color: var(--mainColor);
+    transition-property: all;
+    transition-duration: .5s;
 }
 header nav .navbar-toggler:focus{
     box-shadow: none;
@@ -297,7 +299,7 @@ header .carousel-inner .carousel-item .carousel-caption .btns a{
     transform: rotateY(0);
 }
 
-/* -------BeansCoffee SECTION------- */
+/* -------SERVICES SECTION------- */
 
 #Services{
     background-image: url(../Images/beans_bg.jpg);
@@ -397,8 +399,7 @@ header .carousel-inner .carousel-item .carousel-caption .btns a{
     transform: translate(0);
 }
 
-
-/* -------BeansCoffee SECTION------- */
+/* -------BEANESCOFFEE SECTION------- */
 
 #BeansCoffee{
     background-image: url(../Images/ice_drinks_bg.jpg);
@@ -439,7 +440,11 @@ header .carousel-inner .carousel-item .carousel-caption .btns a{
     color: var(--mainColor);
 }
 
-/* -------Book SECTION------- */
+.modal-dialog{
+    max-width: 700px;
+}
+
+/* -------BOOK SECTION------- */
 
 #Book{
     background-image: url(../Images/black-bg.png);
@@ -463,8 +468,8 @@ header .carousel-inner .carousel-item .carousel-caption .btns a{
     width: 70%;
     margin: auto;
 }
-#Book .row .part2 form .row .input input::placeholder,
-#Book .row .part2 form .row .input textarea::placeholder{
+#Book .row .part2 form .row .input input,
+#Book .row .part2 form .row .input textarea{
     font-weight: 300;
 }
 #Book .row .part2 form .row .input input:focus,
@@ -499,6 +504,8 @@ header .carousel-inner .carousel-item .carousel-caption .btns a{
     bottom: 0;
 }
 
+/* -------FOOTER------- */
+
 footer{
     background-color: #333;
     color: #fff;
@@ -508,4 +515,3 @@ footer span{
     font-weight: 500;
     letter-spacing: 1px;
 }
-
